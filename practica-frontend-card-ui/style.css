@@ -1,0 +1,53 @@
+body{
+  background:black;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+  padding:50px;
+}
+
+/* CONTENEDOR GENERAL */
+.contenedor{
+  display:grid;
+  grid-template-columns: 1fr 1fr ;
+  gap:20px;
+}
+
+/* TARJETAS */
+.card{
+
+  background:linear-gradient(
+    135deg,
+    #1f1b4d,
+    #210d19
+  );
+
+  border-radius:20px;
+
+  padding:30px;
+
+  height:180px;
+  position:relative;
+}
+
+/* TITULO */
+.card h2{
+  font-size:35px;
+  margin-bottom:15px;
+}
+
+/* TEXTO */
+.card p{
+  color:#b3b3b3;
+  line-height:1.5;
+}
+
+/* ICONO */
+.icono{
+
+  position:absolute;
+
+  bottom:20px;
+  right:20px;
+
+  font-size:40px;
+}
